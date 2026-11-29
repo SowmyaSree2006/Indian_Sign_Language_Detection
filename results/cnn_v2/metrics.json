@@ -1,0 +1,7 @@
+{
+    "test_accuracy": 0.986547589302063,
+    "test_loss": 0.035976629704236984,
+    "training_images": 28560,
+    "validation_images": 5040,
+    "testing_images": 8400
+}

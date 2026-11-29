@@ -1,0 +1,11 @@
+{
+    "training_accuracy": 1.0,
+    "training_log_loss": 0.0010354939065878516,
+    "test_accuracy": 0.9997583665579316,
+    "test_log_loss": 0.0035059411794746524,
+    "precision_weighted": 0.9997593691863219,
+    "recall_weighted": 0.9997583665579316,
+    "f1_weighted": 0.9997583622685674,
+    "training_samples": 33108,
+    "testing_samples": 8277
+}

@@ -1,0 +1,10 @@
+{
+    "test_loss": 0.009695770218968391,
+    "accuracy": 0.9992750996737948,
+    "precision_weighted": 0.9992810783097519,
+    "recall_weighted": 0.9992750996737948,
+    "f1_weighted": 0.9992742667888513,
+    "training_epochs": 34,
+    "training_samples": 33108,
+    "testing_samples": 8277
+}
