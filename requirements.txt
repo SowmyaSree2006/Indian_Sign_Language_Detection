@@ -1,0 +1,13 @@
+# Recommended Python version: 3.11.x
+# Install from the project root:
+# python -m pip install -r requirements.txt
+
+
+tensorflow==2.16.2
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-python==4.11.0.86
+scikit-learn
+matplotlib
+joblib
+
